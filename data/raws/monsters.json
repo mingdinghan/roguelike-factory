@@ -1,0 +1,5 @@
+[
+  { "name": "Rat",    "sprite": "monster_rat",    "hp": 4,  "power": 1, "defense": 0, "min_depth": 1, "max_depth": 3, "weight": 10 },
+  { "name": "Goblin", "sprite": "monster_goblin", "hp": 8,  "power": 3, "defense": 1, "min_depth": 2, "max_depth": 6, "weight": 8 },
+  { "name": "Orc",    "sprite": "monster_orc",    "hp": 14, "power": 5, "defense": 2, "min_depth": 4, "max_depth": 10, "weight": 5 }
+]

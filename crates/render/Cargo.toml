@@ -1,0 +1,43 @@
+[package]
+name = "rf-render"
+description = "Bevy 2D sprite renderer and input for the browser and desktop. All game rules live in rf-core."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "roguelike"
+path = "src/main.rs"
+
+[dependencies]
+rf-core.workspace = true
+rf-assets.workspace = true
+rf-autoplay.workspace = true
+# Not the `2d` umbrella: it also turns on Wayland, WebGL2 and multithreading, which we choose per target.
+bevy = { workspace = true, features = [
+    "default_app",
+    "2d_api",
+    "bevy_render",
+    "bevy_core_pipeline",
+    "bevy_post_process",
+    "bevy_sprite_render",
+    "bevy_window",
+    "bevy_winit",
+    "std",
+    "png",
+    "default_font",
+] }
+
+# Browser build: WebGL2 first (broadest support), single-threaded.
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+bevy = { workspace = true, features = ["webgl2", "web"] }
+
+[features]
+# Desktop windowing backends. The browser build ignores these.
+default = ["x11"]
+x11 = ["bevy/x11"]
+wayland = ["bevy/wayland"]
+
+[lints]
+workspace = true

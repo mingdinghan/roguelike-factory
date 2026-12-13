@@ -1,0 +1,26 @@
+[package]
+name = "rf-assets"
+description = "Procedural pixel-art generators, atlas packing, manifest and validators. Same seed, same bytes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rf_assets"
+
+[[bin]]
+name = "gen_assets"
+path = "src/bin/gen_assets.rs"
+
+[dependencies]
+rf-core.workspace = true
+png.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+rf-content.workspace = true
+
+[lints]
+workspace = true

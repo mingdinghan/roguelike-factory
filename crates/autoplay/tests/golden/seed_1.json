@@ -1,0 +1,97 @@
+{
+  "seed": 1,
+  "inputs": [
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    }
+  ],
+  "expected": {
+    "won": true,
+    "turns": 29,
+    "state_hash": "9273844a40eab00c"
+  }
+}

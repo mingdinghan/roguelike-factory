@@ -1,0 +1,265 @@
+{
+  "seed": 2026,
+  "inputs": [
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "West"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "East"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    },
+    {
+      "Move": "South"
+    }
+  ],
+  "expected": {
+    "won": true,
+    "turns": 85,
+    "state_hash": "1e3c3c59d6818c09"
+  }
+}

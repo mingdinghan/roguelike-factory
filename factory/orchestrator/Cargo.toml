@@ -1,0 +1,21 @@
+[package]
+name = "rf-orchestrator"
+description = "Factory control plane: reads WORKFLOW.md, decides which tickets to run, with which model, and when to retry or kill. Pure logic; I/O sits behind traits."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rf_orchestrator"
+
+[[bin]]
+name = "factory"
+path = "src/main.rs"
+
+[dependencies]
+serde.workspace = true
+serde_yaml_ng.workspace = true
+
+[lints]
+workspace = true

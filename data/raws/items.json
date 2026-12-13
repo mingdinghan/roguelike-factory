@@ -1,0 +1,5 @@
+[
+  { "name": "Health Potion", "sprite": "item_potion", "effect": { "Heal": 8 },   "min_depth": 1, "max_depth": 10, "weight": 7 },
+  { "name": "Dagger",        "sprite": "item_dagger", "effect": { "Melee": 2 },  "min_depth": 1, "max_depth": 4,  "weight": 4 },
+  { "name": "Short Sword",   "sprite": "item_sword",  "effect": { "Melee": 4 },  "min_depth": 3, "max_depth": 10, "weight": 3 }
+]

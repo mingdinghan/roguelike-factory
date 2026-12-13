@@ -1,0 +1,5 @@
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+# The browser target is added by CI and by `just setup`/README, not here,
+# so a plain `cargo test` never needs network access to fetch it.

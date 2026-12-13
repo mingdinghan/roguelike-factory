@@ -1,0 +1,18 @@
+[package]
+name = "rf-content"
+description = "Data-driven content: monsters and items from JSON raws, validated strictly, with weighted spawn tables."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rf_content"
+
+[dependencies]
+rf-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

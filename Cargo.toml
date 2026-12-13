@@ -1,0 +1,65 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/core",
+    "crates/mapgen",
+    "crates/content",
+    "crates/assets",
+    "crates/autoplay",
+    "crates/render",
+    "factory/orchestrator",
+]
+# `cargo test` at the root skips the render crate so the inner loop stays fast.
+# CI builds and lints the whole workspace with `--workspace`.
+default-members = [
+    "crates/core",
+    "crates/mapgen",
+    "crates/content",
+    "crates/assets",
+    "crates/autoplay",
+    "factory/orchestrator",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+# Pin the Bevy line deliberately. Upgrades go through a ticket with the full suite as the safety net.
+bevy_ecs = "0.20"
+bevy = { version = "0.20", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.18"
+serde_yaml_ng = "0.10"
+tokio = { version = "1", features = ["rt", "macros", "process", "time", "io-util", "sync"] }
+
+rf-core = { path = "crates/core" }
+rf-mapgen = { path = "crates/mapgen" }
+rf-content = { path = "crates/content" }
+rf-assets = { path = "crates/assets" }
+rf-autoplay = { path = "crates/autoplay" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+# Determinism: iteration order must never depend on hashing.
+disallowed_types = "deny"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+# Used for the browser build: small and fast to download.
+[profile.wasm-release]
+inherits = "release"
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

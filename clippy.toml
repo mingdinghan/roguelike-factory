@@ -1,0 +1,11 @@
+# Determinism rule from the blueprint: no unordered collections in game state.
+# Use BTreeMap / BTreeSet, or sort keys explicitly, wherever iteration order can
+# affect the simulation, map generation or serialised output.
+disallowed-types = [
+    { path = "std::collections::HashMap", reason = "iteration order varies between runs; use BTreeMap" },
+    { path = "std::collections::HashSet", reason = "iteration order varies between runs; use BTreeSet" },
+]
+disallowed-methods = [
+    { path = "std::time::SystemTime::now", reason = "no wall-clock time in the simulation" },
+    { path = "std::time::Instant::now", reason = "no wall-clock time in the simulation" },
+]

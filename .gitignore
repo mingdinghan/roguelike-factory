@@ -1,0 +1,53 @@
+# Build output
+/target/
+**/target/
+
+# Cargo.lock is committed: this workspace builds binaries, and CI needs reproducible builds.
+
+# rustfmt backups
+**/*.rs.bk
+
+# Web build output (wasm-bindgen / wasm-opt / bundler)
+/dist/
+/web/pkg/
+/web/dist/
+*.wasm
+
+# Coverage, profiling and fuzzing
+*.profraw
+*.profdata
+/coverage/
+/tarpaulin-report.html
+/cobertura.xml
+lcov.info
+flamegraph.svg
+perf.data*
+/fuzz/target/
+/fuzz/corpus/
+/fuzz/artifacts/
+/mutants.out*/
+
+# Factory runtime state: per-ticket agent workspaces and logs. Never committed.
+/.factory/
+/workspaces/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors and IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.iml
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

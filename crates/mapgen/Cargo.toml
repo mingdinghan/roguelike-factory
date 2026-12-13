@@ -1,0 +1,16 @@
+[package]
+name = "rf-mapgen"
+description = "Map generation as a builder chain: one initial builder, then meta builders, with snapshots for debugging."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rf_mapgen"
+
+[dependencies]
+rf-core.workspace = true
+
+[lints]
+workspace = true
